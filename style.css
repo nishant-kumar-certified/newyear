@@ -1,0 +1,155 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: "Georgia", serif;
+  color: #ffe9a8;
+  background: radial-gradient(circle at top, #2b1055 0%, #12062a 60%, #05010f 100%);
+  overflow: hidden;
+  padding: 20px;
+}
+
+/* Floating sparkles in the background */
+.sparkles {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(2px 2px at 20% 30%, #ffd700, transparent),
+    radial-gradient(2px 2px at 70% 20%, #ff9de2, transparent),
+    radial-gradient(3px 3px at 40% 70%, #ffd700, transparent),
+    radial-gradient(2px 2px at 85% 60%, #9fe8ff, transparent),
+    radial-gradient(2px 2px at 10% 80%, #ffffff, transparent);
+  background-size: 300px 300px;
+  animation: twinkle 6s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+  from { opacity: 0.4; }
+  to   { opacity: 1; }
+}
+
+.card {
+  position: relative;
+  max-width: 520px;
+  width: 100%;
+  text-align: center;
+  padding: 40px 30px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 215, 0, 0.35);
+  box-shadow: 0 0 40px rgba(255, 190, 0, 0.15);
+  backdrop-filter: blur(6px);
+  animation: fadeIn 1.2s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+  font-size: 2.3rem;
+  color: #ffd700;
+  text-shadow: 0 0 12px rgba(255, 215, 0, 0.6);
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  font-style: italic;
+  margin-bottom: 28px;
+  opacity: 0.9;
+}
+
+.btn {
+  font-family: inherit;
+  font-size: 1.1rem;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  color: #2b1055;
+  background: linear-gradient(135deg, #ffd700, #ff9de2);
+  box-shadow: 0 6px 20px rgba(255, 215, 0, 0.35);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(255, 215, 0, 0.5);
+}
+
+.btn.hidden {
+  display: none;
+}
+
+.result {
+  margin-top: 28px;
+  min-height: 60px;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  animation: fadeIn 0.8s ease-out;
+}
+
+.result .wish {
+  display: block;
+  margin-top: 14px;
+  font-style: italic;
+  color: #9fe8ff;
+}
+
+.note {
+  margin-top: 16px;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+/* Music player */
+.player {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  max-width: calc(100% - 32px);
+}
+
+.music-btn {
+  font-family: inherit;
+  font-size: 0.95rem;
+  padding: 10px 18px;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 215, 0, 0.5);
+  background: rgba(20, 8, 40, 0.8);
+  color: #ffd700;
+  cursor: pointer;
+}
+
+.music-btn:hover {
+  background: rgba(60, 20, 90, 0.9);
+}
+
+.track-name {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+  .card {
+    padding: 30px 20px;
+  }
+}
