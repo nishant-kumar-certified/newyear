@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10172e">
+    <meta name="description" content="A little New Year magic: discover your good fortune for 2027.">
+    <title>Your 2027 Fortune — Happy New Year</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="sky" aria-hidden="true">
+      <span class="star star-one"></span>
+      <span class="star star-two"></span>
+      <span class="star star-three"></span>
+      <span class="star star-four"></span>
+      <span class="star star-five"></span>
+      <span class="glow glow-left"></span>
+      <span class="glow glow-right"></span>
+    </div>
+
+    <main class="page">
+      <header class="masthead">
+        <span class="year-mark" aria-hidden="true">✳</span>
+        <span> A little New Year magic </span>
+        <span class="year-mark" aria-hidden="true">✳</span>
+      </header>
+
+      <section class="greeting" aria-labelledby="page-title">
+        <p class="eyebrow">A fresh chapter begins</p>
+        <h1 id="page-title">Hello, <span>2027</span><i aria-hidden="true">.</i></h1>
+        <p class="intro">May the year ahead bring you wonder, warmth, and wonderful surprises.</p>
+
+        <div class="fortune-card" aria-live="polite" aria-atomic="true">
+          <div class="card-sparkle" aria-hidden="true">✦</div>
+          <p class="fortune-label">YOUR 2027 FORTUNE</p>
+          <p id="fortune" class="fortune">Your next lovely surprise is just around the corner.</p>
+          <span class="card-divider" aria-hidden="true"><span>✧</span></span>
+          <p id="fortune-note" class="fortune-note">A little wish, made just for you.</p>
+        </div>
+
+        <button id="fortune-button" class="fortune-button" type="button">
+          <span>Reveal my fortune</span>
+          <span class="button-arrow" aria-hidden="true">↗</span>
+        </button>
+        <p class="small-print">A new wish, whenever you need one.</p>
+      </section>
+
+      <footer class="footer">
+        <span class="footer-star" aria-hidden="true">✦</span>
+        <span>Here’s to a bright and beautiful 2027</span>
+        <span class="footer-star" aria-hidden="true">✦</span>
+      </footer>
+    </main>
+  </body>
+</html>
